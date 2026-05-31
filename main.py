@@ -1,2 +1,1 @@
-
-,knmmb jnhbjhb
+print("Hello World")
